@@ -1,0 +1,38 @@
+body{
+    background-image: url(border-image.png);
+    position: fixed;
+ top: 0px;
+ left: 0px;
+ margin: 0px;
+ padding: 10px;
+ width: 100%;
+ z-index: 10;
+}
+.product-card{
+    background-color: gainsboro;
+     position: relative;
+ top: 70px;
+ left: 70px;
+     text-align: center;
+     width: 800px;
+     height: 900px;
+     margin-left: 500px;
+}
+.product-description{
+    text-align:start;
+    border: 2px solid gainsboro;
+    background-color: gainsboro;
+    margin-left: 80px;
+    padding: 50px;
+    height: 120px;
+    width: 490px;
+    overflow: scroll;
+}
+.img1{
+    margin-top: 50px;
+    text-align: center;
+    height: 400px;
+}
+.product-price{
+    margin-right: 360px;
+}
